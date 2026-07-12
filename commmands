@@ -1,0 +1,381 @@
+Basic File & Directory Operations
+------------------------------------------------------------------------------------------------------------------------------------------------
+•	ls (Listed as 'is' in image)
+o	Description: Lists all files and folders in your current directory.
+o	Example: ls -l (Shows a detailed list with file sizes and permissions)
+
+•	pwd
+o	Description: "Print Working Directory". Shows the exact folder path you are currently in.
+o	Example: pwd
+  
+•	cd
+o	Description: "Change Directory". Moves you from your current folder to a different one.
+o	Example: cd Documents/
+  
+•	mkdir
+o	Description: "Make Directory". Creates a brand-new, empty folder.
+o	Example: mkdir MyNewFolder
+
+•	mv
+o	Description: Moves a file/folder to a new location, or renames it.
+o	Example: mv old_name.txt new_name.txt (Renames a file)
+  
+•	cp
+o	Description: Copies a file or folder from one place to another.
+o	Example: cp photo.jpg Documents/photo_backup.jpg
+  
+•	rm
+o	Description: Removes (deletes) files or folders permanently.
+o	Example: rm unwanted_file.txt
+  
+•	touch
+o	Description: Creates a brand new, completely blank/empty file instantly.
+o	Example: touch notes.txt
+  
+•	ln (Listed as 'in' in image)
+o	Description: Creates a link (shortcut) from one file to another.
+o	Example: ln -s /path/to/original.txt shortcut.txt (Creates a symbolic link)
+
+•	cat
+o	Description: Displays the entire content of a text file directly inside the terminal.
+o	Example: cat log.txt
+  
+Text Processing & System Info
+-------------------------------------------------------------------------------------------------------------------------------------------
+•	clear
+o	Description: Clears all text from your terminal screen so you have a clean slate.
+o	Example: clear
+  
+•	echo
+o	Description: Prints out text or variables to the terminal screen.
+o	Example: echo "Hello Linux"
+  
+•	less
+o	Description: Opens a large text file, allowing you to scroll through it page by page.
+o	Example: less massive_log_file.txt
+  
+•	man
+o	Description: "Manual". Displays the official built-in documentation and help guide for any command.
+o	Example: man ls
+
+•	uname (Listed as 'unman' in image)
+o	Description: Prints detailed system information about your operating system and kernel.
+o	Example: uname -a
+  
+•	whoami
+o	Description: Displays the username of the user currently logged into the terminal session.
+o	Example: whoami
+  
+•	tar
+o	Description: Used to compress multiple files into a single .tar archive file, or extract them.
+o	Example: tar -cvf archive.tar folder_to_compress/
+  
+•	grep
+o	Description: Searches through files to find lines that match a specific word or pattern.
+o	Example: grep "error" server.log
+  
+•	head
+o	Description: Outputs the very first few lines (default is 10) of a text file.
+o	Example: head config.txt
+  
+•	tail
+o	Description: Outputs the very last few lines (default is 10) of a text file.
+o	Example: tail -f live_output.log (The -f follows new changes live)
+  
+Comparison, Automation & Services
+-----------------------------------------------------------------------------------------------------------------------------------------------
+  
+•	diff
+o	Description: Compares two text files line-by-line and highlights the differences between them.
+o	Example: diff file1.txt file2.txt
+  
+•	cmp
+o	Description: Compares two files byte-by-byte to see if they are identical.
+o	Example: cmp file1.txt file2.txt
+  
+•	comm
+o	Description: Compares two sorted files and displays common lines vs unique lines in columns.
+o	Example: comm list1.txt list2.txt
+  
+•	sort
+o	Description: Alphabetically or numerically sorts the contents of a text file.
+o	Example: sort names.txt
+  
+•	export
+o	Description: Sets environment variables that persist for child processes in the shell session.
+o	Example: export PATH=$PATH:/my/custom/bin
+  
+•	zip
+o	Description: Compresses files into a standard .zip format to save disk space.
+o	Example: zip documents.zip report1.pdf report2.pdf
+  
+•	unzip
+o	Description: Extracts compressed files out of a .zip archive.
+o	Example: unzip documents.zip
+  
+•	ssh
+o	Description: Securely connects to a remote computer/server over a network using encrypted terminal sessions.
+o	Example: ssh username@192.168.1.50
+  
+•	service
+o	Description: Starts, stops, or restarts background system services (like web servers).
+o	Example: sudo service apache2 restart
+
+•	ps
+o	Description: Displays a snapshot list of currently active programs running on your computer right now.
+o	Example: ps aux
+
+Networking & System Control
+----------------------------------------------------------------------------------------------------------------------------------------------
+•	kill & killall
+o	Description: kill terminates a specific program using its Process ID (PID). killall terminates all programs by name.
+o	Example: kill 1234 or killall firefox
+
+•	df
+o	Description: Shows your system's hard drive space, highlighting total, used, and available space.
+o	Example: df -h (The -h prints it out in human-readable GB/MB formatting)
+
+•	mount
+o	Description: Attaches external storage drives (like a USB stick or hard drive) into your Linux file system directory tree.
+o	Example: sudo mount /dev/sdb1 /mnt/usb
+
+•	chmod
+o	Description: Changes read, write, and execute permissions of a file or folder.
+o	Example: chmod +x script.sh (Makes a script file executable)
+
+•	chown
+o	Description: Changes the owner or user-group assigned to a specific file or directory.
+o	Example: sudo chown john:users document.txt
+
+•	ifconfig
+o	Description: Displays network card details, active IP addresses, netmasks, and hardware MAC data.
+o	Example: ifconfig
+
+•	traceroute
+o	Description: Maps out and displays every single router/hop your internet traffic passes through to reach a website.
+o	Example: traceroute google.com
+
+•	wget
+o	Description: Downloads web pages or standalone files straight from the internet directly to your directory.
+o	Example: wget [https://example.com/file.zip](https://example.com/file.zip)
+
+•	ufw
+o	Description: Uncomplicated Firewall. A simple tool to control incoming and outgoing network traffic blocks.
+o	Example: sudo ufw enable
+
+•	iptables
+o	Description: An advanced, rule-based firewall framework built into the Linux kernel for routing network packets.
+o	Example: sudo iptables -L (Lists active firewall rules)
+
+Package Management & User Security
+-----------------------------------------------------------------------------------------------------------------------------------------------
+•	apt, pacman, yum, rpm
+o	Description: Native package managers used across different Linux flavors (Ubuntu, Arch, RedHat) to install software.
+o	Example: sudo apt install vlc
+
+•	sudo
+o	Description: Superuser Do. Temporarily elevates permissions to run administrative commands securely.
+o	Example: sudo apt update
+
+•	cal
+o	Description: Prints out a handy, formatted calendar of the current month inside your terminal text window.
+o	Example: cal
+
+•	alias
+o	Description: Creates a custom short nickname for any long, complex command you use often.
+o	Example: alias update="sudo apt update && sudo apt upgrade"
+
+•	dd
+o	Description: A low-level utility tool used to duplicate, backup, and copy raw disk blocks or flash bootable operating system files.
+o	Example: sudo dd if=ubuntu.iso of=/dev/sdX bs=4M status=progress
+
+•	whereis
+o	Description: Finds and displays the binary source code and manual directory tracks for a specific program tool.
+o	Example: whereis python
+
+•	whatis
+o	Description: Searches the internal database to give you a quick, single-line explanation of what any specific command does.
+o	Example: whatis grep
+
+•	top
+o	Description: Opens a live tracker displaying current CPU usage, RAM consumption, and background resource performance.
+o	Example: top
+
+•	useradd
+o	Description: Creates a fresh, brand-new user profile or user account on the Linux system.
+o	Example: sudo useradd -m shihab
+
+•	passwd
+o	Description: Sets, modifies, or resets password security combinations for system accounts.
+o	Example: passwd (Changes your own current login password)
+
+
+
+1. System Update & Package Management
+
+•	sudo apt update
+o	Description: Updates the local package index lists to discover available upgrades and new software packages. 
+o	Example: sudo apt update
+
+•	sudo apt upgrade
+o	Description: Upgrades all currently installed software packages on the system to their newest versions. 
+o	Example: sudo apt upgrade
+
+2. File & Directory Navigation
+
+•	pwd
+o	Description: "Print Working Directory". Shows the exact folder path you are currently working inside. 
+o	Example: pwd
+
+•	ls -la
+o	Description: Lists all files and directories in long format, including hidden files (those starting with a dot). 
+o	Example: ls -la
+
+•	cd
+o	Description: "Change Directory". Moves you from your current folder location to a different target folder. 
+o	Example: cd Downloads/hacking/
+
+•	cd ..
+o	Description: Moves your terminal session back up one step into the parent directory. 
+o	Example: cd ..
+
+3. File & Directory Operations
+
+•	cp
+o	Description: Copies files or folders from a source location to a specified destination. 
+o	Example: cp document.txt backup_folder/
+
+•	mv
+o	Description: Moves files or folders to a new location, or renames them if kept in the same place. 
+o	Example: mv old_name.txt new_name.txt
+
+•	rm
+o	Description: Removes (deletes) files from the system permanently. 
+o	Example: rm file_name
+
+•	rm -rf
+o	Description: Forcefully and recursively removes a folder along with all its files and subdirectories without prompting for confirmation. 
+o	Example: rm -rf folder_name
+
+•	touch
+o	Description: Creates a brand-new, completely empty file without any internal text or content context. 
+o	Example: touch file_name
+
+•	mkdir
+o	Description: "Make Directory". Creates a new, empty folder at your specified path. 
+o	Example: mkdir folder_name
+
+4. Text Viewing & Editing
+
+•	cat
+o	Description: Displays the full contents of a text file directly on your terminal screen. 
+o	Example: cat file_name
+
+•	nano / vim
+o	Description: Opens interactive text editors directly inside the terminal window to modify file configurations. 
+o	Example: nano file_name
+
+5. Search & File Identification
+
+•	find
+o	Description: Searches the entire system or a specific directory tree for files matching designated criteria like names or extensions. 
+o	Example: find / -name "*.php"
+
+•	grep
+o	Description: Searches through text files to look for specific words, lines, or character patterns. 
+o	Example: grep "admin" main.py
+
+•	locate
+o	Description: Quickly finds files anywhere on the operating system by referencing a pre-indexed database. 
+o	Example: locate test.txt
+
+•	file
+o	Description: Analyzes and determines the exact file type or properties of a target file. 
+o	Example: file file_name
+
+6. System Info & Process Monitoring
+
+•	history
+o	Description: Displays a running historical list of all the commands you have previously executed in your terminal. 
+o	Example: history
+
+•	sudo -l
+o	Description: Lists the explicit privileges, limitations, and admin commands allowed for your user profile. 
+o	Example: sudo -l
+
+•	ps aux
+o	Description: Shows a comprehensive live snapshot of every single active program and background service currently running on the operating system. 
+o	Example: ps aux | grep apache2
+
+•	uname -a
+o	Description: Prints out detailed hardware architecture, system distribution name, and core kernel version data. 
+o	Example: uname -a
+
+•	env
+o	Description: Displays all active shell environment variables such as execution paths, language profiles, and system settings. 
+o	Example: env
+
+7. Penetration Testing & Security Tools
+
+•	msfconsole
+o	Description: Launches the terminal command-line interface for the Metasploit Framework vulnerability exploitation suite. 
+o	Example: msfconsole
+
+•	hydra
+o	Description: A fast network login cracking tool used to run automated dictionary brute-force attacks against connection protocols like SSH or FTP. 
+o	Example: hydra -l admin -p wordlist.txt 10.0.0.5 ssh
+
+•	john
+o	Description: John the Ripper; a password security tool used to audit and crack password hash values offline using wordlists. 
+o	Example: john --wordlist=/usr/share/wordlists/rockyou.txt hashes.txt
+
+•	nikto
+o	Description: An automated scanner that tests web servers for dangerous file directories, outdated software versions, and insecure server configurations. 
+o	Example: nikto -h [http://192.168.1.50](http://192.168.1.50)
+
+•	sqlmap
+o	Description: An advanced penetration testing tool that automates detecting and exploiting SQL injection security flaws in database-driven sites. 
+o	Example: sqlmap -u "url_link"
+
+•	burpsuite
+o	Description: Opens a graphical Java application web proxy used to capture, intercept, inspect, and tweak live traffic flowing between a browser and a target server. 
+o	Example: burpsuite
+
+•	dirb / gobuster
+o	Description: Automated tools that brute-force lookups against web servers using wordlists to find hidden directory pathways and active web files. 
+o	Example: gobuster dir -u [http://10.0.0.5/](http://10.0.0.5/) -w /usr/share/wordlists/dirb/common.txt
+
+•	wireshark
+o	Description: A graphical packet analyzer application used to capture, log, and microscopically examine network data packets traveling over a network interface in real time. 
+o	Example: wireshark
+
+8. Networking Commands
+
+•	ping
+o	Description: Sends a sequence of test packets to an IP address or web domain to confirm if a distant server machine is active and responding. 
+o	Example: ping -c 4 google.com
+
+•	ifconfig
+o	Description: Displays details for your network interfaces, hardware network cards, MAC addresses, and assigned IP configurations. 
+o	Example: ifconfig
+
+•	netstat / ss
+o	Description: Displays all active network socket connections, routing pathways, and listening network ports. 
+o	Example: ss -tuln
+
+•	nmap
+o	Description: A network mapper tool used to scan target systems to map out open ports, identify running software services, and guess operating system types. 
+o	Example: nmap -sV -O 192.168.1.1
+
+•	curl / wget
+o	Description: Command-line download tools used to pull files, fetch assets, or grab raw source pages directly off web links. 
+o	Example: curl -I [http://example.com](http://example.com)
+
+•	traceroute
+o	Description: Maps and tracks out the explicit network hop sequence (routers) that data packets navigate across to arrive at a target host. 
+o	Example: traceroute google.com
+
+•	dig / nslookup
+o	Description: Queries domain name systems (DNS) to retrieve direct IP registration mappings, nameservers, or mail records for domains. 
+o	Example: dig example.com ANY
+
